@@ -1,5 +1,3 @@
-# Configs
-
 ## develop only
 parkertron supports yaml primarily but also supports json.
 
